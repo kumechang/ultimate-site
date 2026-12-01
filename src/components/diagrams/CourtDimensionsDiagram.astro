@@ -1,0 +1,102 @@
+---
+// アルティメットのコート規格を、寸法つきで示す図解（WFDF付則A1.2、本則2.4・2.5・2.6）
+// 縮尺は1m=5px（全長100m=500px、幅37m=185px）
+---
+
+<figure class="not-prose my-6">
+  <svg
+    viewBox="-10 0 580 290"
+    role="img"
+    aria-labelledby="court-dim-title court-dim-desc"
+    class="mx-auto h-auto w-full max-w-2xl"
+  >
+    <title id="court-dim-title">アルティメットのコート寸法図</title>
+    <desc id="court-dim-desc">
+      全長100m×幅37mの長方形のコート。両端に奥行き18mのエンドゾーンがあり、その間のセントラルゾーンは64m。各ゴールラインから18mの位置、サイドラインの中間に、ブリックマークが1つずつある。コートの8つの角にはコーンを置く。
+    </desc>
+
+    <!-- エンドゾーン（両端） -->
+    <rect x="40" y="50" width="90" height="185" fill="#e0f2fe" />
+    <rect x="450" y="50" width="90" height="185" fill="#e0f2fe" />
+    <!-- セントラルゾーン -->
+    <rect x="130" y="50" width="320" height="185" fill="#ecfdf5" />
+
+    <!-- 外周線（サイドライン・エンドライン） -->
+    <rect x="40" y="50" width="500" height="185" fill="none" stroke="#475569" stroke-width="2.5" />
+    <!-- ゴールライン -->
+    <line x1="130" y1="50" x2="130" y2="235" stroke="#475569" stroke-width="2.5" />
+    <line x1="450" y1="50" x2="450" y2="235" stroke="#475569" stroke-width="2.5" />
+
+    <!-- ゾーン名 -->
+    <text x="85" y="138" text-anchor="middle" fill="#0369a1" font-size="16" font-weight="700" font-family="sans-serif">エンド</text>
+    <text x="85" y="158" text-anchor="middle" fill="#0369a1" font-size="16" font-weight="700" font-family="sans-serif">ゾーン</text>
+    <text x="495" y="138" text-anchor="middle" fill="#0369a1" font-size="16" font-weight="700" font-family="sans-serif">エンド</text>
+    <text x="495" y="158" text-anchor="middle" fill="#0369a1" font-size="16" font-weight="700" font-family="sans-serif">ゾーン</text>
+    <text x="290" y="98" text-anchor="middle" fill="#334155" font-size="17" font-weight="700" font-family="sans-serif">セントラルゾーン</text>
+
+    <!-- ブリックマーク（ゴールラインから18m、サイドラインの中間） -->
+    <g stroke="#0f172a" stroke-width="2.5" stroke-linecap="round">
+      <line x1="214" y1="136" x2="226" y2="148" />
+      <line x1="226" y1="136" x2="214" y2="148" />
+      <line x1="354" y1="136" x2="366" y2="148" />
+      <line x1="366" y1="136" x2="354" y2="148" />
+    </g>
+    <text x="220" y="168" text-anchor="middle" fill="#0f172a" font-size="14" font-family="sans-serif">ブリック</text>
+    <text x="220" y="184" text-anchor="middle" fill="#0f172a" font-size="14" font-family="sans-serif">マーク</text>
+    <text x="360" y="168" text-anchor="middle" fill="#0f172a" font-size="14" font-family="sans-serif">ブリック</text>
+    <text x="360" y="184" text-anchor="middle" fill="#0f172a" font-size="14" font-family="sans-serif">マーク</text>
+
+    <!-- ゴールラインからブリックマークまで18m -->
+    <line x1="132" y1="206" x2="218" y2="206" stroke="#64748b" stroke-width="1.5" />
+    <line x1="132" y1="201" x2="132" y2="211" stroke="#64748b" stroke-width="1.5" />
+    <line x1="218" y1="201" x2="218" y2="211" stroke="#64748b" stroke-width="1.5" />
+    <text x="175" y="224" text-anchor="middle" fill="#475569" font-size="14" font-family="sans-serif">18m</text>
+
+    <!-- ゴールラインの名称 -->
+    <text x="136" y="68" fill="#475569" font-size="13" font-family="sans-serif">ゴールライン</text>
+
+    <!-- コーン（8か所）。見分けやすいよう橙色の三角で示す -->
+    <g fill="#f97316" stroke="#9a3412" stroke-width="1">
+      <polygon points="40,42 34,54 46,54" />
+      <polygon points="130,42 124,54 136,54" />
+      <polygon points="450,42 444,54 456,54" />
+      <polygon points="540,42 534,54 546,54" />
+      <polygon points="40,243 34,231 46,231" />
+      <polygon points="130,243 124,231 136,231" />
+      <polygon points="450,243 444,231 456,231" />
+      <polygon points="540,243 534,231 546,231" />
+    </g>
+
+    <!-- 全長100mの寸法線（上） -->
+    <g stroke="#64748b" stroke-width="1.5">
+      <line x1="40" y1="22" x2="540" y2="22" />
+      <line x1="40" y1="16" x2="40" y2="28" />
+      <line x1="540" y1="16" x2="540" y2="28" />
+    </g>
+    <rect x="262" y="10" width="56" height="20" fill="#ffffff" />
+    <text x="290" y="27" text-anchor="middle" fill="#0f172a" font-size="16" font-weight="700" font-family="sans-serif">100m</text>
+
+    <!-- 幅37mの寸法線（左） -->
+    <g stroke="#64748b" stroke-width="1.5">
+      <line x1="20" y1="50" x2="20" y2="235" />
+      <line x1="14" y1="50" x2="26" y2="50" />
+      <line x1="14" y1="235" x2="26" y2="235" />
+    </g>
+    <text x="10" y="142" text-anchor="middle" fill="#0f172a" font-size="16" font-weight="700" font-family="sans-serif" transform="rotate(-90 10 142)">37m</text>
+
+    <!-- 区間ごとの寸法線（下）：18m / 64m / 18m -->
+    <g stroke="#64748b" stroke-width="1.5">
+      <line x1="40" y1="262" x2="540" y2="262" />
+      <line x1="40" y1="256" x2="40" y2="268" />
+      <line x1="130" y1="256" x2="130" y2="268" />
+      <line x1="450" y1="256" x2="450" y2="268" />
+      <line x1="540" y1="256" x2="540" y2="268" />
+    </g>
+    <text x="85" y="284" text-anchor="middle" fill="#0f172a" font-size="16" font-weight="700" font-family="sans-serif">18m</text>
+    <text x="290" y="284" text-anchor="middle" fill="#0f172a" font-size="16" font-weight="700" font-family="sans-serif">64m</text>
+    <text x="495" y="284" text-anchor="middle" fill="#0f172a" font-size="16" font-weight="700" font-family="sans-serif">18m</text>
+  </svg>
+  <figcaption class="mt-2 text-center text-xs text-slate-500">
+    全長100m×幅37m（WFDF付則A1.2）。橙色の三角はコーンの位置（8か所）で、縮尺は目安
+  </figcaption>
+</figure>
