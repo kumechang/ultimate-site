@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 220" role="img" aria-labelledby="court-diagram-title court-diagram-desc">
   <title id="court-diagram-title">アルティメットのコート図解</title>
   <desc id="court-diagram-desc">
-    縦64m×横37mのプレイングフィールドと、両端に18mのエンドゾーンを持つコート全体の規格を示した図。
+    縦64m×横37mのセントラルゾーンと、両端に18mのエンドゾーンを持つコート全体の規格を示した図。
   </desc>
 
-  <!-- プレイングフィールド -->
+  <!-- セントラルゾーン -->
   <rect x="96" y="25" width="308" height="150" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="2" />
   <!-- エンドゾーン（両端） -->
   <rect x="10" y="25" width="86" height="150" fill="#e0f2fe" stroke="#a7f3d0" stroke-width="2" />
@@ -14,7 +14,7 @@
   <text x="53" y="121" text-anchor="middle" fill="#0369a1" font-size="13" font-weight="600" font-family="sans-serif">ゾーン</text>
   <text x="447" y="105" text-anchor="middle" fill="#0369a1" font-size="13" font-weight="600" font-family="sans-serif">エンド</text>
   <text x="447" y="121" text-anchor="middle" fill="#0369a1" font-size="13" font-weight="600" font-family="sans-serif">ゾーン</text>
-  <text x="250" y="105" text-anchor="middle" fill="#334155" font-size="14" font-weight="600" font-family="sans-serif">プレイングフィールド</text>
+  <text x="250" y="105" text-anchor="middle" fill="#334155" font-size="14" font-weight="600" font-family="sans-serif">セントラルゾーン</text>
 
   <!-- 幅37mの寸法線 -->
   <line x1="512" y1="25" x2="512" y2="175" stroke="#64748b" stroke-width="1.5" />

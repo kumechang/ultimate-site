@@ -1,0 +1,88 @@
+---
+// ファウル・バイオレーションのコールから、プレイ再開までの流れ（WFDF本則 15〜16章・10章・9.5）の図解
+// 内容は /basics/fouls/ の本文にある手順と同じ。画面幅360pxを基準にした縦長の図で、スマホでも文字が小さくなりすぎないようにしている
+---
+
+<figure class="not-prose my-6">
+  <svg
+    viewBox="0 0 360 540"
+    role="img"
+    aria-labelledby="foulflow-title foulflow-desc"
+    class="mx-auto w-full max-w-sm"
+    font-family="sans-serif"
+  >
+    <title id="foulflow-title">ファウル・バイオレーションのコールから再開までの流れ</title>
+    <desc id="foulflow-desc">
+      1. 反則に気づいたらすぐにコールする。2. ディスクが空中にある場合や、スロワーが投げる動作に関わるコールの場合は、所有権が確立するまでプレイを続け、コールした側が保持すれば成立、保持できなければ停止して影響があればスロワーへ戻す。それ以外は直ちにプレイを止め、コールの復唱が望ましい。3. コールを受けた側は、認める、コンテストする、影響がなかったと合意する、のいずれかを選ぶ。4. チェックで再開し、ストールカウントは守備側の反則なら1から、攻撃側の反則なら最大9、ピックなどは最大6から再開する。
+    </desc>
+
+    <defs>
+      <marker id="foulflow-arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+        <path d="M0,0 L8,4 L0,8 Z" fill="#64748b"></path>
+      </marker>
+    </defs>
+
+    <!-- ① コール -->
+    <rect x="20" y="8" width="320" height="50" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"></rect>
+    <text x="32" y="28" fill="#0c4a6e" font-size="13" font-weight="700">① コール</text>
+    <text x="32" y="48" fill="#334155" font-size="12">反則に気づいたら、すぐにコールする（15.8）</text>
+
+    <line x1="180" y1="58" x2="180" y2="76" stroke="#64748b" stroke-width="1.5" marker-end="url(#foulflow-arrow)"></line>
+
+    <!-- ② 分岐 -->
+    <rect x="20" y="78" width="320" height="50" rx="8" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.5"></rect>
+    <text x="32" y="98" fill="#78350f" font-size="13" font-weight="700">② ディスクは空中にある？</text>
+    <text x="32" y="118" fill="#334155" font-size="12">またはスロワーが投げる動作に関わるコール？（16.2）</text>
+
+    <line x1="96" y1="128" x2="96" y2="154" stroke="#64748b" stroke-width="1.5" marker-end="url(#foulflow-arrow)"></line>
+    <line x1="264" y1="128" x2="264" y2="154" stroke="#64748b" stroke-width="1.5" marker-end="url(#foulflow-arrow)"></line>
+    <text x="104" y="146" fill="#475569" font-size="11" font-weight="700">いいえ</text>
+    <text x="272" y="146" fill="#475569" font-size="11" font-weight="700">はい</text>
+
+    <rect x="20" y="156" width="152" height="112" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"></rect>
+    <text x="30" y="177" fill="#334155" font-size="12" font-weight="700">直ちにプレイ停止</text>
+    <text x="30" y="197" fill="#334155" font-size="12">コールの復唱が望ましい</text>
+    <text x="30" y="217" fill="#334155" font-size="12">ターンオーバーは</text>
+    <text x="30" y="233" fill="#334155" font-size="12">起きない</text>
+    <text x="30" y="255" fill="#64748b" font-size="11">（15.7・16.1）</text>
+
+    <rect x="188" y="156" width="152" height="112" rx="8" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.5"></rect>
+    <text x="198" y="177" fill="#334155" font-size="12" font-weight="700">所有権が確立する</text>
+    <text x="198" y="193" fill="#334155" font-size="12" font-weight="700">までプレイを続ける</text>
+    <text x="198" y="213" fill="#334155" font-size="12">コール側が保持：成立</text>
+    <text x="198" y="229" fill="#334155" font-size="12">保持できない：停止し、</text>
+    <text x="198" y="245" fill="#334155" font-size="12">影響ありならスロワーへ</text>
+    <text x="198" y="261" fill="#64748b" font-size="11">（16.2.4）</text>
+
+    <line x1="96" y1="268" x2="96" y2="288" stroke="#64748b" stroke-width="1.5"></line>
+    <line x1="264" y1="268" x2="264" y2="288" stroke="#64748b" stroke-width="1.5"></line>
+    <line x1="96" y1="288" x2="264" y2="288" stroke="#64748b" stroke-width="1.5"></line>
+    <line x1="180" y1="288" x2="180" y2="306" stroke="#64748b" stroke-width="1.5" marker-end="url(#foulflow-arrow)"></line>
+
+    <!-- ③ 応答 -->
+    <text x="20" y="324" fill="#0c4a6e" font-size="13" font-weight="700">③ コールを受けた側の応答</text>
+    <rect x="20" y="334" width="100" height="50" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"></rect>
+    <text x="70" y="355" text-anchor="middle" fill="#064e3b" font-size="12" font-weight="700">認める</text>
+    <text x="70" y="373" text-anchor="middle" fill="#334155" font-size="11">（異議なし）</text>
+    <rect x="130" y="334" width="100" height="50" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"></rect>
+    <text x="180" y="355" text-anchor="middle" fill="#064e3b" font-size="12" font-weight="700">コンテスト</text>
+    <text x="180" y="373" text-anchor="middle" fill="#334155" font-size="11">（15.10）</text>
+    <rect x="240" y="334" width="100" height="50" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"></rect>
+    <text x="290" y="355" text-anchor="middle" fill="#064e3b" font-size="12" font-weight="700">影響なしと合意</text>
+    <text x="290" y="373" text-anchor="middle" fill="#334155" font-size="11">（16.3）</text>
+
+    <line x1="180" y1="384" x2="180" y2="402" stroke="#64748b" stroke-width="1.5" marker-end="url(#foulflow-arrow)"></line>
+
+    <!-- ④ 再開 -->
+    <rect x="20" y="404" width="320" height="122" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"></rect>
+    <text x="32" y="424" fill="#0c4a6e" font-size="13" font-weight="700">④ チェックで再開（10章）</text>
+    <text x="32" y="444" fill="#334155" font-size="12">認めた：反則ごとの扱いで再開（17・18章）</text>
+    <text x="32" y="462" fill="#334155" font-size="12">コンテスト：合意できなければ、最後に</text>
+    <text x="32" y="478" fill="#334155" font-size="12">　争いのなかったスロワーへ（1.12）</text>
+    <text x="32" y="496" fill="#334155" font-size="12">ストールカウント（9.5）：守備側の反則は1から、</text>
+    <text x="32" y="512" fill="#334155" font-size="12">　攻撃側の反則は最大9、ピックなどは最大6</text>
+  </svg>
+  <figcaption class="mt-2 text-center text-xs text-slate-500">
+    反則のコールから再開までの流れ（カッコ内はWFDF本則の条番号。インフラクションは、コールしてもプレイが止まらない（15.2））
+  </figcaption>
+</figure>

@@ -1,0 +1,59 @@
+---
+// ハンマースローの飛び方の概念図（真上から見た図・右投げ）
+// 根拠：USA Ultimate『Teaching Ultimate』（Hammer）の「右投げは目標より左・上を狙い、右へカーブして、
+// 受け手の上か近くで裏向きのまま水平になる」という記述。USA Ultimate指導カード（Skill #9）にも「右投げは左から右へ弧を描くので受け手の片側を狙う」とある。
+// 高さ（上）の変化は真上からの図では表せないため、本文とキャプションで補う。
+// 注：教本（Basic Skills, Strategy, and Drills）の「左へ急に返りやすい」は向きが読み取れないため、図には反映していない。
+---
+
+<figure class="not-prose my-6">
+  <svg
+    viewBox="0 0 360 270"
+    role="img"
+    aria-labelledby="hammer-path-title hammer-path-desc"
+    class="mx-auto h-auto w-full max-w-md"
+  >
+    <title id="hammer-path-title">ハンマースローの飛び方の概念図（真上から見た図・右投げ）</title>
+    <desc id="hammer-path-desc">
+      手前にいる右投げのスロワーから、奥にいる受け手へ向かう図。破線は受け手をまっすぐ狙う線。
+      実線のディスクの軌道は、受け手より左側へ向けて出たあと、右へカーブして受け手の近くに届く。
+    </desc>
+    <defs>
+      <marker id="hammer-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0 0 L10 5 L0 10 z" class="fill-sky-700"></path>
+      </marker>
+    </defs>
+
+    <rect x="1" y="1" width="358" height="268" rx="8" class="fill-white stroke-slate-200"></rect>
+
+    <!-- 受け手をまっすぐ狙う線 -->
+    <line x1="190" y1="212" x2="190" y2="62" class="stroke-slate-400" stroke-width="1.5" stroke-dasharray="5 5"></line>
+    <text x="198" y="150" class="fill-slate-500" font-size="12">まっすぐ狙う線</text>
+
+    <!-- ディスクの軌道：左へ出て、右へカーブして受け手へ -->
+    <path
+      d="M186 208 C 126 176, 112 108, 182 64"
+      fill="none"
+      class="stroke-sky-700"
+      stroke-width="3"
+      marker-end="url(#hammer-arrow)"
+    ></path>
+    <text x="22" y="132" class="fill-sky-800" font-size="13" font-weight="600">ディスクの軌道</text>
+    <text x="22" y="148" class="fill-sky-800" font-size="11">左へ出て、</text>
+    <text x="22" y="163" class="fill-sky-800" font-size="11">右へカーブ</text>
+
+    <!-- 受け手 -->
+    <circle cx="190" cy="48" r="14" class="fill-slate-100 stroke-slate-500" stroke-width="2"></circle>
+    <text x="214" y="46" class="fill-slate-700" font-size="13" font-weight="600">受け手</text>
+    <text x="214" y="62" class="fill-slate-600" font-size="11">近くで裏向きのまま水平に</text>
+
+    <!-- スロワー -->
+    <circle cx="190" cy="228" r="14" class="fill-slate-700 stroke-slate-700"></circle>
+    <text x="214" y="232" class="fill-slate-700" font-size="13" font-weight="600">スロワー（右投げ）</text>
+
+    <text x="180" y="262" text-anchor="middle" class="fill-slate-500" font-size="11">真上から見た概念図。実際は「上」も狙う（図では表せません）</text>
+  </svg>
+  <figcaption class="mt-2 text-center text-xs text-slate-500">
+    右投げのハンマーの飛び方のイメージ（USA Ultimate『Teaching Ultimate』と指導カードの記述にもとづく概念図）。資料の説明は右投げが前提です。
+  </figcaption>
+</figure>

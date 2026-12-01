@@ -1,0 +1,65 @@
+---
+// ミックスの男女の人数比が、ポイントごとに入れ替わる様子の図解（WFDF付則A6.2.1「Ratio Rule A」）
+// 1点目の比率は「例」。実際は、最初のディスクトスのあとの追加のディスクトスの勝者が選ぶ
+const points = [
+  { n: 1, a: true },
+  { n: 2, a: false },
+  { n: 3, a: false },
+  { n: 4, a: true },
+  { n: 5, a: true },
+  { n: 6, a: false },
+  { n: 7, a: false },
+  { n: 8, a: true },
+  { n: 9, a: true },
+];
+const boxW = 52;
+const gap = 8;
+const startX = 10;
+---
+
+<figure class="not-prose my-6">
+  <svg
+    viewBox="0 0 560 160"
+    role="img"
+    aria-labelledby="players-ratio-title players-ratio-desc"
+    class="mx-auto h-auto w-full max-w-2xl"
+  >
+    <title id="players-ratio-title">ミックスの人数比が入れ替わるパターン</title>
+    <desc id="players-ratio-desc">
+      1点目を女性マッチング4人・男性マッチング3人とした例。2・3点目は男性マッチング4人・女性マッチング3人、4・5点目は1点目と同じ、6・7点目は逆、というように、2点ごとに入れ替わる。
+    </desc>
+
+    {
+      points.map((p, i) => {
+        const x = startX + i * (boxW + gap);
+        const fill = p.a ? '#e0f2fe' : '#fef3c7';
+        const stroke = p.a ? '#0284c7' : '#b45309';
+        const textColor = p.a ? '#075985' : '#78350f';
+        return (
+          <g>
+            <rect x={x} y="40" width={boxW} height="62" rx="6" fill={fill} stroke={stroke} stroke-width="2" />
+            <text x={x + boxW / 2} y="65" text-anchor="middle" fill={textColor} font-size="15" font-weight="700" font-family="sans-serif">
+              {p.a ? '女4' : '男4'}
+            </text>
+            <text x={x + boxW / 2} y="87" text-anchor="middle" fill={textColor} font-size="15" font-weight="700" font-family="sans-serif">
+              {p.a ? '男3' : '女3'}
+            </text>
+            <text x={x + boxW / 2} y="124" text-anchor="middle" fill="#334155" font-size="15" font-family="sans-serif">
+              {p.n}点目
+            </text>
+          </g>
+        );
+      })
+    }
+
+    <text x="10" y="22" fill="#0f172a" font-size="14" font-weight="700" font-family="sans-serif">
+      各ポイントの人数比（女＝女性マッチング、男＝男性マッチングの選手数）
+    </text>
+    <text x="10" y="152" fill="#475569" font-size="13" font-family="sans-serif">
+      1点目は例。2・3点目は逆、4・5点目は1点目と同じ、と続く
+    </text>
+  </svg>
+  <figcaption class="mt-2 text-center text-xs text-slate-500">
+    1点目の比率は、追加のディスクトスの勝者が選ぶ（WFDF付則A6.2.1）。ハーフタイムは入れ替えのパターンに影響しない
+  </figcaption>
+</figure>
