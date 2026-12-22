@@ -4,6 +4,8 @@ on:
   schedule:
     - cron: '17 21 * * *' # 毎日 6:17（日本時間）
   workflow_dispatch:
+  push: # 動作確認のための一時的な設定。確認後に外す
+    branches: [claude/project-thread-glij36]
 
 permissions:
   contents: read
