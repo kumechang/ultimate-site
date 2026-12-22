@@ -44,6 +44,20 @@ order: 1
 
 `gear` 配下の記事内にある `<AffiliateCard amazonUrl="#TODO-..." />` のURLを、取得したAmazonアソシエイトリンクに差し替えてください。フッターの開示文（`src/consts.ts` の `AFFILIATE_DISCLOSURE`）は規約に沿って必ず表示する運用にしています。
 
+## 掲載商品の自動チェック（Amazon Creators API）
+
+`.github/workflows/amazon-check.yml` が毎日 6:17（日本時間）に、`gear` 記事の `<AffiliateCard />` の商品を確認します。商品情報を取得できない・新品を購入できる出品がない・リンクの形式が違う商品があると、Issue「Amazon掲載商品の確認が必要です」にまとめ、解消すると閉じます。記事は自動では書き換えません。
+
+認証情報は、リポジトリの Settings → Secrets and variables → Actions → New repository secret に登録します（ファイルやチャットには書かない）。
+
+| 名前 | 値 |
+| --- | --- |
+| `AMAZON_CREATORS_ID` | 認証情報ID |
+| `AMAZON_CREATORS_SECRET` | 認証情報のシークレット |
+| `AMAZON_CREATORS_VERSION` | 認証情報のバージョン（例: `2.3`、`3.3`。未登録は `3.3`） |
+
+登録後、Actions → 「Amazon掲載商品チェック」→ Run workflow で手動実行できます。API の利用には、過去30日間に10件以上の適格販売が必要です。API から取得したデータは保存しません。
+
 ## 開発
 
 ```bash
