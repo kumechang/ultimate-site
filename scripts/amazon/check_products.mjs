@@ -29,6 +29,9 @@ const TOKEN_URLS = {
   3.3: 'https://api.amazon.co.jp/auth/o2/token',
 };
 
+/** 適格販売が条件に足りないときのエラー。失敗にせず、確認を見送る。 */
+export class NotEligibleError extends Error {}
+
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 /** ギア記事の <AffiliateCard /> から、カード名・ASIN・タグを読み取る。 */
@@ -104,6 +107,9 @@ async function getItems(asins, { authorization, partnerTag }, fetchFn, wait) {
     if (res.status === 429 && attempt < 4) {
       await wait(2000 * attempt);
       continue;
+    }
+    if (res.status === 403 && data.reason === 'AssociateNotEligible') {
+      throw new NotEligibleError('利用条件（過去30日間に10件以上の適格販売）を満たしていないため、確認を見送りました。');
     }
     const detail = [data.type, data.reason, data.message].filter(Boolean).join(' / ');
     // まとめて問い合わせた全件が取得できない場合
@@ -208,11 +214,19 @@ async function main() {
     return;
   }
 
-  const problems = await checkCards(cards, {
+  const credentials = {
     id: AMAZON_CREATORS_ID.trim(),
     secret: AMAZON_CREATORS_SECRET.trim(),
     version: (AMAZON_CREATORS_VERSION || '3.3').trim(),
-  });
+  };
+  let problems;
+  try {
+    problems = await checkCards(cards, credentials);
+  } catch (error) {
+    if (!(error instanceof NotEligibleError)) throw error;
+    console.log(`::notice::${error.message}`);
+    return;
+  }
   const body = buildReport(problems, cards.length);
   console.log(body);
 
