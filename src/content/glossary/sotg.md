@@ -1,8 +1,9 @@
 ---
 term: SOTG（スピリット・オブ・ザ・ゲーム）
 titleTerm: SOTG
+seoTitle: SOTG（スピリット・オブ・ザ・ゲーム）とは？アルティメットの理念
 description: SOTG（スピリット・オブ・ザ・ゲーム）とは、審判の代わりに選手自身が判定し、フェアプレーの責任を全員が負うという、アルティメットの根幹になる考え方。WFDFルールの第1章に定められています。
-updatedDate: 2026-11-24
+updatedDate: 2026-12-23
 order: 5
 ---
 

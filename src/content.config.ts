@@ -54,6 +54,8 @@ const glossary = defineCollection({
     // 長い用語名（例: SOTG（スピリット・オブ・ザ・ゲーム））をページタイトルでは短くしたい場合のみ指定
     titleTerm: z.string().optional(),
     reading: z.string().optional(),
+    // 検索結果向けに、ページタイトル（<title>とh1）を個別に指定したい用語だけ使う
+    seoTitle: z.string().optional(),
     description: z.string().optional(),
     updatedDate: z.coerce.date().optional(),
     order: z.number().default(0),

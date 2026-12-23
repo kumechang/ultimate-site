@@ -2,7 +2,7 @@
 term: ハンドラー
 reading: はんどらー
 description: ハンドラーとは、アルティメットのオフェンスで、止まったディスクを動かし始める役割（ポジション）のこと。公式ルールに定義のない戦術用語で、資料によって使い方が少し異なります。
-updatedDate: 2026-12-01
+updatedDate: 2026-12-23
 order: 18
 ---
 
@@ -42,6 +42,6 @@ order: 18
 - [ピボット](/glossary/pivot/)：スロワーが軸足を使って体の向きを変える動き
 - [マーク](/glossary/mark/)：スロワーにつくディフェンスの動き
 - [戦術の基本](/basics/tactics/)
-- [3大スロー解説](/skills/throws/)
+- [3大スロー解説](/skills/throws/)・[バックハンド](/skills/backhand/)・[フォアハンド](/skills/forehand/)
 
 出典：USA Ultimate『Basic Skills, Strategy, and Drills』（Definitions "Cagger/Dump/Reset"・"Upfield"、Positions、Zone Offense）、JFDA『フライングディスク競技指導者テキスト』（オフェンス「ポジションと役割」）、WFDF指導者向け資料（4.4、Technical Skill）、[WFDF Rules of Ultimate 2025-2028](https://rules.wfdf.sport/)（本則12.2）。

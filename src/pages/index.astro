@@ -3,6 +3,37 @@ import { Image } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import discThrowJump from '../assets/hero/disc-throw-jump.avif';
 
+// 主な記事への直接リンク。一覧ページを経由せずに、トップから読めるようにする。
+const topics = [
+  {
+    title: 'ルールを知る',
+    links: [
+      { href: '/basics/rules/', label: '基本ルール' },
+      { href: '/basics/number-of-players/', label: '何人でやる？人数とミックスの人数比' },
+      { href: '/basics/field-size/', label: 'コートのサイズ' },
+      { href: '/basics/fouls/', label: '反則の種類と流れ' },
+      { href: '/basics/vs-disc-golf/', label: 'ディスクゴルフとの違い' },
+    ],
+  },
+  {
+    title: '投げ方を覚える',
+    links: [
+      { href: '/skills/backhand/', label: 'バックハンドスロー' },
+      { href: '/skills/forehand/', label: 'フォアハンド（フリック）' },
+      { href: '/skills/hammer/', label: 'ハンマースロー' },
+      { href: '/basics/positions/', label: 'ポジションと役割' },
+    ],
+  },
+  {
+    title: '始める',
+    links: [
+      { href: '/start/where-to-play/', label: '体験できる場所の探し方' },
+      { href: '/start/what-to-buy/', label: '始めるのに必要な道具' },
+      { href: '/start/find-team/', label: 'サークル・チームの探し方' },
+    ],
+  },
+];
+
 const sections = [
   {
     href: '/basics/',
@@ -27,7 +58,7 @@ const sections = [
   {
     href: '/start/',
     title: '始め方',
-    desc: '体験できる場所、サークル・チーム・個アルの探し方。',
+    desc: '体験できる場所、サークル・チーム・個人参加の探し方。',
   },
 ];
 ---
@@ -63,6 +94,26 @@ const sections = [
       >
         アルティメットとは？を読む
       </a>
+    </div>
+  </section>
+
+  <section class="mt-16">
+    <h2 class="section-heading text-2xl font-bold text-slate-900">知りたいことから読む</h2>
+    <div class="mt-6 grid gap-6 sm:grid-cols-3">
+      {topics.map((topic) => (
+        <div>
+          <h3 class="font-semibold text-slate-900">{topic.title}</h3>
+          <ul class="mt-2 space-y-2 text-sm">
+            {topic.links.map((link) => (
+              <li>
+                <a href={link.href} data-nav={`home-topic-${link.href.split('/')[2]}`} class="text-sky-700 underline">
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
     </div>
   </section>
 
