@@ -3,7 +3,7 @@ term: ブレイク（ブレイクスロー）
 titleTerm: ブレイク
 reading: ぶれいく
 description: ブレイク（ブレイクスロー）とは、ディフェンスがフォースをかけた方向とは逆側へ通すパスのこと。守備から始まったポイントでの得点を指す使い方もある、公式ルールに定義のない戦術用語です。
-updatedDate: 2026-11-24
+updatedDate: 2026-12-23
 order: 10
 ---
 
@@ -47,6 +47,6 @@ USA Ultimateの指導資料は、フォース・フォアハンドでのマー�
 - [カップ](/glossary/cup/)：ゾーンディフェンスでブレイクを防ぐ陣形
 - [スタック](/glossary/stack/)：オフェンスの隊形
 - [戦術解説](/basics/tactics/)：フォースとブレイクの全体像
-- [3大スロー解説](/skills/throws/)：バックハンド・フォアハンド（フリック）の違い
+- [バックハンド](/skills/backhand/)・[フォアハンド（フリック）](/skills/forehand/)：投げ方の解説
 
 出典：USA Ultimate『Basic Skills, Strategy, and Drills』（Definitions、The Force）、[WFDF Rules of Ultimate 2025-2028](https://rules.wfdf.sport/)（本則4.5.3、Appendix v2.0 B5.4.1.2）。
