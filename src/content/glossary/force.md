@@ -2,7 +2,7 @@
 term: フォース
 reading: ふぉーす
 description: フォースとは、マーカーがスロワーに投げさせる方向をフィールドの片側に限定して守ること。フォース・ミドルなどの種類がある、公式ルールに定義のない守備の戦術用語です。
-updatedDate: 2026-11-24
+updatedDate: 2026-12-23
 order: 8
 ---
 
@@ -52,6 +52,6 @@ USA Ultimateの指導資料は、よく使われるマークの仕方として�
 - [カップ](/glossary/cup/)：ゾーンディフェンスでフォースをかける陣形
 - [スタック](/glossary/stack/)：フォースと向き合うオフェンスの隊形
 - [戦術の基本](/basics/tactics/)：フォースとブレイクの図解
-- [3大スロー解説](/skills/throws/)：バックハンドとフォアハンド（フリック）の違い
+- [バックハンド](/skills/backhand/)・[フォアハンド（フリック）](/skills/forehand/)：投げ方の解説
 
 出典：USA Ultimate『Basic Skills, Strategy, and Drills』（Person-to-Person Defense - The Force）、[WFDF Rules of Ultimate 2025-2028](https://rules.wfdf.sport/)（本則17.5・18.1、Official Annotations 18.4）。
